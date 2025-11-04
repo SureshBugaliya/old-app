@@ -409,11 +409,27 @@ function App() {
 
           {/* Additional Health Info */}
           <div className="mt-16 bg-gradient-to-r from-blue-600 to-cyan-500 rounded-3xl p-12 text-white text-center shadow-2xl animate-fade-in-up" style={{animationDelay: '0.6s'}}>
-            <Droplets className="w-16 h-16 mx-auto mb-6 animate-float" />
-            <h3 className="text-3xl font-bold mb-4">More Than Just Hydration</h3>
+            <Heart className="w-16 h-16 mx-auto mb-6 animate-float" />
+            <h3 className="text-3xl font-bold mb-4">Your Daily Dose of Wellness</h3>
             <p className="text-xl max-w-3xl mx-auto opacity-95 leading-relaxed">
-              Cleanergizer brings you water enriched with natural energy resonance—restoring the vitality that modern purification removes. It's your first-class ticket to cellular health and wellness, connecting ancient wisdom with modern science.
+              Every glass of Cleanergizer water is a step toward better health. Feel the difference as naturally structured water nourishes your cells, boosts your immunity, supports detoxification, and brings balance to your body and mind. This isn't just water—it's wellness you can drink.
             </p>
+          </div>
+          
+          {/* Health Statistics */}
+          <div className="mt-16 grid md:grid-cols-4 gap-8">
+            {[
+              { number: "70%", label: "Of Your Body is Water", desc: "Make every drop count for your health" },
+              { number: "90%", label: "Brain Function", desc: "Depends on proper hydration" },
+              { number: "3min", label: "Quick Transform", desc: "From ordinary to extraordinary water" },
+              { number: "100%", label: "Natural Process", desc: "No chemicals, just pure wellness" }
+            ].map((stat, idx) => (
+              <div key={idx} className="bg-white rounded-2xl p-8 text-center shadow-lg hover:shadow-2xl transition-all animate-fade-in-up" style={{animationDelay: `${0.7 + idx * 0.1}s`}}>
+                <div className="text-4xl font-bold text-blue-600 mb-2">{stat.number}</div>
+                <div className="text-lg font-semibold text-gray-800 mb-1">{stat.label}</div>
+                <div className="text-sm text-gray-600">{stat.desc}</div>
+              </div>
+            ))}
           </div>
         </div>
       </section>
