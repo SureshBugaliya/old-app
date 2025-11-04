@@ -465,7 +465,7 @@ function App() {
                   icon: Clock,
                   step: "02",
                   title: "Wait 3 Minutes",
-                  desc: "Let natural energy resonance work its magic. The device polarizes limescale and restructures water molecules"
+                  desc: "Natural energy resonance restructures water molecules at the cellular level, creating structured water that your body can absorb more efficiently"
                 },
                 {
                   icon: Sparkles,
