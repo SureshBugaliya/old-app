@@ -610,27 +610,27 @@ function App() {
               Ancient Wisdom Meets Modern Science
             </span>
             <h2 className="text-4xl sm:text-5xl font-bold mb-8">
-              Why India Needs Cleanergizer
+              Reclaim Your Water's Healing Power
             </h2>
             <div className="space-y-6 text-lg leading-relaxed">
               <p className="text-xl">
-                Every day, millions of Indians drink RO, bottled, or filtered water that is <strong>safe</strong>, but often <strong>lifeless</strong>.
+                Every day, millions of Indians drink RO, bottled, or filtered water that is <strong>safe</strong>, but often <strong>dead</strong>—stripped of its natural vitality and healing properties.
               </p>
               <p>
-                When water passes through multiple stages of purification, it loses its natural mineral balance, energetic structure, and vital essence. You're left with water that quenches thirst but doesn't truly nourish your cells.
+                Modern purification removes contaminants, but it also removes life. You're left with water that hydrates but doesn't heal, that quenches but doesn't energize, that fills but doesn't nourish at the cellular level.
               </p>
               <p>
-                Ancient Indian wisdom has always known water as <strong>"Jal" – the carrier of Prana (life force)</strong>. The Vedas speak of water not just as H₂O, but as a living element that holds memory, energy, and vitality.
+                Ancient Indian wisdom recognized water as <strong>"Jal" – the carrier of Prana (life force)</strong>. The Vedas teach that water is not merely H₂O, but a living, conscious element that holds energy, memory, and the power to transform health from within.
               </p>
               <div className="pt-8 pb-4">
                 <div className="inline-block bg-white/20 backdrop-blur-sm rounded-2xl px-8 py-6">
                   <p className="text-2xl sm:text-3xl font-bold">
-                    Cleanergizer restores what modern processing takes away.
+                    Cleanergizer revives water's natural healing intelligence.
                   </p>
                 </div>
               </div>
               <p className="text-xl pt-4">
-                It's time to reconnect with water as nature intended—structured, energized, and alive with wellness potential.
+                Drink water that supports your body's innate wisdom. Experience hydration that heals, energizes, and brings you back into balance—the way nature always intended.
               </p>
             </div>
           </div>
