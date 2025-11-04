@@ -790,23 +790,25 @@ function App() {
 
       {/* Video Modal */}
       {isVideoModalOpen && (
-        <div className="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 flex items-center justify-center p-4" data-testid="video-modal">
-          <div className="relative w-full max-w-4xl bg-white rounded-3xl overflow-hidden shadow-2xl">
+        <div className="fixed inset-0 bg-black/90 backdrop-blur-sm z-50 flex items-center justify-center p-4" data-testid="video-modal" onClick={() => setIsVideoModalOpen(false)}>
+          <div className="relative w-full max-w-5xl" onClick={(e) => e.stopPropagation()}>
             <button 
               onClick={() => setIsVideoModalOpen(false)} 
               data-testid="close-video-modal-btn"
-              className="absolute top-4 right-4 z-10 w-10 h-10 bg-white/90 backdrop-blur-sm rounded-full flex items-center justify-center hover:bg-white transition-all shadow-lg"
+              className="absolute -top-12 right-0 z-10 w-12 h-12 bg-white/90 backdrop-blur-sm rounded-full flex items-center justify-center hover:bg-white transition-all shadow-lg"
             >
-              <span className="text-2xl text-gray-700">×</span>
+              <span className="text-3xl text-gray-700">×</span>
             </button>
-            <div className="aspect-video bg-gray-900 flex items-center justify-center">
-              <div className="text-center text-white p-8">
-                <Play className="w-16 h-16 mx-auto mb-4 text-cyan-400" />
-                <p className="text-xl mb-2">Product Demonstration Video</p>
-                <p className="text-gray-400">Coming Soon</p>
-                <p className="text-sm text-gray-500 mt-4">For more information, please contact us</p>
-              </div>
+            <div className="aspect-video bg-black rounded-2xl overflow-hidden shadow-2xl">
+              <iframe
+                src="https://drive.google.com/file/d/1R2AZSEJSUTKVsH6CnEIo3h7jrwuaXFCB/preview"
+                className="w-full h-full"
+                allow="autoplay"
+                allowFullScreen
+                title="Cleanergizer Product Video"
+              />
             </div>
+            <p className="text-white text-center mt-4 text-lg">Cleanergizer - Transform Your Water, Transform Your Health</p>
           </div>
         </div>
       )}
