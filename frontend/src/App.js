@@ -563,6 +563,105 @@ function App() {
         </div>
       </section>
 
+      {/* Drinking Water Health Focus */}
+      <section className="py-24 px-4 bg-gradient-to-br from-cyan-50 via-blue-50 to-white" data-testid="drinking-health-section">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-16 animate-fade-in-up">
+            <span className="inline-block px-4 py-2 bg-blue-100 text-blue-700 rounded-full text-sm font-semibold mb-4">
+              The Cleanergizer Difference
+            </span>
+            <h2 className="text-4xl sm:text-5xl font-bold mb-6">
+              Not Just Water — <span className="text-blue-600">Wellness in Every Sip</span>
+            </h2>
+            <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+              Discover how Cleanergizer-enhanced drinking water supports your body's natural healing processes and elevates your daily wellness routine
+            </p>
+          </div>
+
+          <div className="grid lg:grid-cols-2 gap-12 items-center mb-16">
+            <div className="space-y-6 animate-fade-in-up">
+              <h3 className="text-3xl font-bold text-gray-900">What Happens When You Drink Cleanergizer Water Daily?</h3>
+              <div className="space-y-4">
+                {[
+                  {
+                    day: "Day 1-3",
+                    title: "Immediate Hydration Boost",
+                    desc: "Notice smoother, lighter water that your body absorbs more efficiently. Feel refreshed and energized."
+                  },
+                  {
+                    day: "Week 1",
+                    title: "Increased Energy & Clarity",
+                    desc: "Experience sustained energy throughout the day, improved mental focus, and better sleep quality."
+                  },
+                  {
+                    day: "Week 2-4",
+                    title: "Digestive & Cellular Wellness",
+                    desc: "Notice improved digestion, natural detoxification, healthier skin, and enhanced immune function."
+                  },
+                  {
+                    day: "Long-term",
+                    title: "Holistic Health Transformation",
+                    desc: "Support optimal cellular function, emotional balance, vitality, and overall mind-body wellness."
+                  }
+                ].map((phase, idx) => (
+                  <div key={idx} className="flex gap-4 p-5 bg-white rounded-2xl shadow-md hover:shadow-xl transition-all">
+                    <div className="flex-shrink-0">
+                      <div className="w-12 h-12 bg-gradient-to-br from-blue-600 to-cyan-500 rounded-xl flex items-center justify-center text-white font-bold">
+                        {idx + 1}
+                      </div>
+                    </div>
+                    <div>
+                      <div className="text-xs font-semibold text-blue-600 mb-1">{phase.day}</div>
+                      <h4 className="font-bold text-lg mb-1">{phase.title}</h4>
+                      <p className="text-gray-600 text-sm">{phase.desc}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="space-y-8 animate-fade-in-up" style={{animationDelay: '0.2s'}}>
+              <div className="bg-gradient-to-br from-blue-600 to-cyan-500 rounded-3xl p-10 text-white shadow-2xl">
+                <Heart className="w-12 h-12 mb-4" />
+                <h3 className="text-2xl font-bold mb-4">Why Drinking Water Quality Matters</h3>
+                <p className="text-lg leading-relaxed opacity-95 mb-6">
+                  Your body is 70% water. Every cell, tissue, and organ depends on water to function. When you drink structured, revitalized water, you're not just hydrating—you're giving your body the foundation it needs to heal, thrive, and maintain optimal health.
+                </p>
+                <ul className="space-y-3">
+                  {[
+                    "Better nutrient absorption at cellular level",
+                    "Enhanced oxygen delivery to tissues",
+                    "Improved waste elimination & detox",
+                    "Balanced pH levels for optimal health",
+                    "Stronger immune system response"
+                  ].map((benefit, idx) => (
+                    <li key={idx} className="flex items-start gap-3">
+                      <CheckCircle2 className="w-5 h-5 flex-shrink-0 mt-0.5" />
+                      <span>{benefit}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              <div className="bg-white rounded-3xl p-8 shadow-xl">
+                <div className="flex items-center gap-4 mb-4">
+                  <div className="w-16 h-16 bg-gradient-to-br from-green-500 to-emerald-500 rounded-2xl flex items-center justify-center">
+                    <Leaf className="w-8 h-8 text-white" />
+                  </div>
+                  <div>
+                    <h4 className="text-xl font-bold">Safe for Everyone</h4>
+                    <p className="text-gray-600 text-sm">From infants to elders</p>
+                  </div>
+                </div>
+                <p className="text-gray-700">
+                  100% natural process means Cleanergizer water is safe and beneficial for all ages—children, adults, pregnant women, and seniors can all enjoy enhanced hydration and wellness.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Product Gallery */}
       <section id="gallery" className="py-24 px-4 bg-white" data-testid="gallery-section">
         <div className="max-w-7xl mx-auto">
