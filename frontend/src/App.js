@@ -223,14 +223,14 @@ function App() {
               </div>
               
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight">
-                Transform Your Water,
+                Drink Water That
                 <span className="block mt-2 bg-gradient-to-r from-blue-600 via-cyan-500 to-blue-500 bg-clip-text text-transparent animate-gradient">
-                  Transform Your Health
+                  Heals & Energizes
                 </span>
               </h1>
               
               <p className="text-lg sm:text-xl text-gray-600 leading-relaxed">
-                Cleanergizer revitalizes your water naturally in just 3 minutes. Experience enhanced cellular health, optimal hydration, and a pathway to holistic wellness through structured water.
+                Cleanergizer transforms ordinary drinking water into a powerful wellness elixir. In just 3 minutes, unlock enhanced cellular health, natural energy boost, improved digestion, and mental clarity through structured, revitalized water.
               </p>
               
               <div className="flex flex-wrap gap-4">
