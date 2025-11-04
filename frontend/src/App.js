@@ -470,8 +470,8 @@ function App() {
                 {
                   icon: Sparkles,
                   step: "03",
-                  title: "Enjoy & Thrive",
-                  desc: "Remove device and drink naturally structured water. Experience smoother taste, better hydration, and enhanced wellness"
+                  title: "Drink & Feel the Difference",
+                  desc: "Remove device and drink your wellness water. Feel increased energy, better digestion, mental clarity, and optimal cellular hydration throughout the day"
                 }
               ].map((item, idx) => (
                 <Card key={idx} className="relative border-2 hover:border-blue-300 hover:shadow-2xl transition-all duration-300 bg-gradient-to-br from-white to-blue-50 animate-fade-in-up" style={{animationDelay: `${idx * 0.2}s`}}>
