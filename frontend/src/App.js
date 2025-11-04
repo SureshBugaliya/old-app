@@ -439,13 +439,13 @@ function App() {
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16 animate-fade-in-up">
             <span className="inline-block px-4 py-2 bg-cyan-100 text-cyan-700 rounded-full text-sm font-semibold mb-4">
-              Simple Process
+              Simple 3-Minute Process
             </span>
             <h2 className="text-4xl sm:text-5xl font-bold mb-4">
-              How <span className="text-blue-600">It Works</span>
+              Your Path to <span className="text-blue-600">Healthier Hydration</span>
             </h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              Transform ordinary water into structured, revitalized water in three simple steps
+              Transform ordinary drinking water into a wellness powerhouse in just three simple steps
             </p>
           </div>
           
