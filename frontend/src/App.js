@@ -733,7 +733,7 @@ function App() {
                 </div>
               </div>
               <p className="text-gray-400 leading-relaxed text-lg mb-6">
-                Transform your water, transform your life. Experience the power of naturally structured water for holistic wellness.
+                Drink wellness, not just water. Experience the transformative power of naturally structured water that heals, energizes, and restores balance to your body and mind.
               </p>
               <div className="flex gap-4">
                 <Button 
